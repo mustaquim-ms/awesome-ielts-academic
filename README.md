@@ -101,6 +101,7 @@ A meticulously curated, beginner-to-advanced learning path with **50+ free resou
 - [IELTS Vocabulary Tips – IELTS Liz](https://ieltsliz.com/ielts-vocabulary/)  
 - [IELTS Collocations & Phrases – IELTS Advantage](https://www.ieltsadvantage.com/ielts-vocabulary-collocations-phrases/)  
 - [Grammar for IELTS – Cambridge English](https://www.cambridgeenglish.org/learning-english/exams/ielts/grammar-for-ielts/)  
+- [Word Atlas / Ciguang (Open-Source CC BY 4.0 Visual IELTS Dataset & Offline FSRS-6 iOS App)](https://github.com/designfuchen/word-atlas) — 7,298 illustrated academic words + 14,596 UK & US voiced example sentences (6,060+ Stars).
 
 ---
 
