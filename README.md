@@ -111,6 +111,7 @@ A meticulously curated, beginner-to-advanced learning path with **50+ free resou
 - [Official IELTS Practice Materials – IDP](https://www.ieltsessentials.com/global/prepare)  
 - [Cambridge IELTS Sample Papers (Official)](https://www.cambridgeenglish.org/learning-english/exams/ielts/)  
 - [IELTS Mock Tests – Magoosh](https://magoosh.com/ielts/ielts-practice-tests/)  
+* [IELTSora](https://ieltsora.com) - Free IELTS preparation with 120 full mock tests and AI Writing and Speaking feedback, no subscription.
 
 ---
 
